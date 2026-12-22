@@ -10,7 +10,7 @@ This repository holds documentation and example settings only. The tools themsel
 |---|---|---|
 | Documents to Markdown | PDF, Word and PowerPoint files (and images, with OCR) to clean Markdown, split into chunks that follow headings, with page numbers | https://apify.com/tedock/doc-to-markdown |
 | Audio & Video Transcriber | Audio or video links and podcast feeds to text with timestamps, plus SRT and VTT subtitle files (open-source Whisper) | https://apify.com/tedock/transcribe-audio |
-| Company Jobs Feed | Open jobs from Greenhouse, Lever, Ashby, Workable and SmartRecruiters for companies you name, or from a built-in list of about 9,500 companies, in one format | https://apify.com/tedock/company-jobs-feed |
+| Company Jobs Feed | Open jobs from Greenhouse, Lever, Ashby and Workable for companies you name, or from a built-in list of about 6,000 Greenhouse, Lever and Workable companies, in one format | https://apify.com/tedock/company-jobs-feed |
 | Website Tech Stack Detector | The CMS, shop platform, analytics and hosting of each website in a list | https://apify.com/tedock/tech-stack-detector |
 
 Pricing is pay per result on Apify, and Apify's free monthly credit lets you try each one. Current prices are on each tool's page.
@@ -50,18 +50,20 @@ Keep your token private. Apify's own guide for each client is at https://docs.ap
 
 - "Convert this PDF to Markdown and keep the tables: https://example.com/report.pdf"
 - "Transcribe the newest episode of this podcast feed and give me the SRT file."
-- "List data engineer jobs posted in the last 14 days at companies from the built-in list. Use the exact phrase 'data engineer'."
+- "List data engineer jobs posted in the last 14 days at companies from the built-in list."
 - "Which CMS does each of these ten websites use?"
 
 ## Honest limits
 
 - Scanned or very complex pages can come out imperfect. Check anything important against the original.
 - The transcriber works on direct audio, video and feed links, not on YouTube or Spotify pages, and does not label speakers.
-- The jobs feed covers five hiring systems only, and pay is shown only when the employer publishes it.
+- The jobs feed covers four hiring systems only, and pay is shown only when the employer publishes it.
 - These tools read only public pages and files. Use them on content you have the right to use.
 
 ## Questions and problems
 
 Open an issue on the tool's Apify page (Issues tab). Replies usually come within a day.
+
+*Updated December 22, 2026: jobs feed coverage changed.*
 
 *Made by tedock. The README was drafted with AI help.*
